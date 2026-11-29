@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "images": {
+    "personal": {
+      "path": "assets/b54c7f6ed065686a3da9d22a8a9d36c481633deb329c24f3343adb8edda10856.png",
+      "sha256": "b54c7f6ed065686a3da9d22a8a9d36c481633deb329c24f3343adb8edda10856",
+      "alt": "Ask Before You Sign graphic with a provider checklist, contract, shield, and Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/b54c7f6ed065686a3da9d22a8a9d36c481633deb329c24f3343adb8edda10856.png",
+      "sha256": "b54c7f6ed065686a3da9d22a8a9d36c481633deb329c24f3343adb8edda10856",
+      "alt": "Ask Before You Sign graphic with a provider checklist, contract, shield, and Cloud2e logo."
+    }
+  }
+}
