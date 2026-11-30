@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "images": {
+    "personal": {
+      "path": "assets/d8b5276b44a49bc357c5cceb56950673b9d51ef5afc7df7c65f3117522671309.png",
+      "sha256": "d8b5276b44a49bc357c5cceb56950673b9d51ef5afc7df7c65f3117522671309",
+      "alt": "Recovery Is Access Control graphic linking helpdesk verification to secure account recovery."
+    },
+    "company": {
+      "path": "assets/d8b5276b44a49bc357c5cceb56950673b9d51ef5afc7df7c65f3117522671309.png",
+      "sha256": "d8b5276b44a49bc357c5cceb56950673b9d51ef5afc7df7c65f3117522671309",
+      "alt": "Recovery Is Access Control graphic linking helpdesk verification to secure account recovery."
+    }
+  }
+}
