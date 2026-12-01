@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-03",
+  "images": {
+    "personal": {
+      "path": "assets/35968381846cf37125c5178031ddcfee10089f2e0b95116a73c056fbc129fd10.png",
+      "sha256": "35968381846cf37125c5178031ddcfee10089f2e0b95116a73c056fbc129fd10",
+      "alt": "Containment Needs Authority graphic showing an isolated endpoint and an approval decision."
+    },
+    "company": {
+      "path": "assets/35968381846cf37125c5178031ddcfee10089f2e0b95116a73c056fbc129fd10.png",
+      "sha256": "35968381846cf37125c5178031ddcfee10089f2e0b95116a73c056fbc129fd10",
+      "alt": "Containment Needs Authority graphic showing an isolated endpoint and an approval decision."
+    }
+  }
+}
