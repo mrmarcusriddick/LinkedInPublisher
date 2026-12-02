@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04",
+  "posts": {
+    "personal": "A cloud resource without an owner is easy to deploy and hard to govern.\n\nA practical inventory should answer three questions: who owns it, what business service depends on it, and what should happen when it is no longer needed. Those answers help teams review cost, plan changes, and avoid keeping forgotten infrastructure alive by default.\n\nWe at Cloud2e connect that operating discipline to cloud engineering across Azure, Azure Government, and AWS. The service includes architecture, migration, virtual machines and containers, plus automation and orchestration. The goal is not simply to move workloads. It is to give the team a clearer, more manageable operating model after the move.\n\nIf your cloud estate has grown faster than its ownership records, start with the inventory before adding another tool.\n\nhttps://www.cloud2e.com/services/azure-aws-cloud-services/\n\n#CloudOperations #ManagedIT",
+    "company": "Cloud inventory becomes useful when every resource carries business context.\n\nA virtual machine name or subscription ID may identify an object, but it does not explain who approves changes, which workload depends on it, or when it can be retired. Adding ownership and lifecycle context gives operations teams a better basis for cost reviews, maintenance planning, and cleanup decisions.\n\nCloud2e designs, migrates, and operates cloud environments across Azure, Azure Government, and AWS. Our public cloud service description includes architecture, application modernization, virtual machines, containers, automation, and orchestration. These capabilities can help organizations turn a collection of deployed resources into an environment that is easier to understand and operate.\n\nBefore the next deployment, ask whether the resource will have an accountable owner and a defined lifecycle from day one.\n\nhttps://www.cloud2e.com/services/azure-aws-cloud-services/\n\n#CloudEngineering #Azure #AWS"
+  },
+  "sources": [
+    "https://www.cloud2e.com/services/azure-aws-cloud-services/"
+  ]
+}

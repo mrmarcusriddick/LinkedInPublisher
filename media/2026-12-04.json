@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "images": {
+    "personal": {
+      "path": "assets/4ff46a5d58ee0163f80539f286d23c54b3efacc9004a62d68fe7f17ca095c402.png",
+      "sha256": "4ff46a5d58ee0163f80539f286d23c54b3efacc9004a62d68fe7f17ca095c402",
+      "alt": "Cloud resource tiles with owner icons under the headline Cloud Resources Need Owners."
+    },
+    "company": {
+      "path": "assets/4ff46a5d58ee0163f80539f286d23c54b3efacc9004a62d68fe7f17ca095c402.png",
+      "sha256": "4ff46a5d58ee0163f80539f286d23c54b3efacc9004a62d68fe7f17ca095c402",
+      "alt": "Cloud resource tiles with owner icons under the headline Cloud Resources Need Owners."
+    }
+  }
+}
