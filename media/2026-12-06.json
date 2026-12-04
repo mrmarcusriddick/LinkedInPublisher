@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-06",
+  "images": {
+    "personal": {
+      "path": "assets/2557fece5ca6e378d0e57e605db83c136e3ebbee9e5328895ff917fa70ce26da.png",
+      "sha256": "2557fece5ca6e378d0e57e605db83c136e3ebbee9e5328895ff917fa70ce26da",
+      "alt": "Evidence records linked to recurring calendar checkpoints under the headline Keep Evidence Current."
+    },
+    "company": {
+      "path": "assets/2557fece5ca6e378d0e57e605db83c136e3ebbee9e5328895ff917fa70ce26da.png",
+      "sha256": "2557fece5ca6e378d0e57e605db83c136e3ebbee9e5328895ff917fa70ce26da",
+      "alt": "Evidence records linked to recurring calendar checkpoints under the headline Keep Evidence Current."
+    }
+  }
+}

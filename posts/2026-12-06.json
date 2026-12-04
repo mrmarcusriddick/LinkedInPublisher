@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-06",
+  "posts": {
+    "personal": "Evidence can go stale even when the file still opens.\n\nAn access review, maintenance record, or system inventory reflects a point in time. A practical evidence process should identify the owner, the review interval, the next due date, and the record that proves the work was completed. Otherwise, a well-organized folder can hide an aging program.\n\nWe at Cloud2e use the CMMC Tracker as a system of record for this operational work. It brings registries, assessments, POA&M information, recurring maintenance checklists, evidence links, timestamped completion history, and exports into one application. The intended benefit is not to replace the underlying security tools. It is to make recurring responsibilities and their supporting records easier to see and manage.\n\nA useful question for this week: which evidence item will expire next, and who owns its refresh?\n\nhttps://www.cloud2e.com/cmmc-tracker/\n\n#CMMC #EvidenceManagement",
+    "company": "A shared folder can store evidence. It cannot tell the team what needs to be refreshed next.\n\nCMMC preparation includes operational records that change over time: inventories, access records, incidents, changes, maintenance activities, and remediation information. Giving each recurring activity an owner, cadence, completion history, and evidence link makes the program easier to operate between review milestones.\n\nThe CLOUD2E CMMC Tracker consolidates program registries, self-assessment records, POA&M information, recurring maintenance checklists, operational forms, and evidence exports. It serves as a system of record and evidence layer over the security program. It does not replace the Microsoft 365, Entra ID, Intune, Defender, or Sentinel capabilities that implement and operate technical controls.\n\nGood evidence management should make the next required action visible, not merely preserve the last completed document.\n\nhttps://www.cloud2e.com/cmmc-tracker/\n\n#CMMC #ComplianceOperations #Evidence"
+  },
+  "sources": [
+    "https://www.cloud2e.com/cmmc-tracker/"
+  ]
+}
