@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "images": {
+    "personal": {
+      "path": "assets/b833e252f35dcc47460eb5a9f8fd25c44c34358c9006aff8ff321350c25a2950.png",
+      "sha256": "b833e252f35dcc47460eb5a9f8fd25c44c34358c9006aff8ff321350c25a2950",
+      "alt": "Cloud2e graphic: Ask about the handoff—scope, ownership and deliverables."
+    },
+    "company": {
+      "path": "assets/b833e252f35dcc47460eb5a9f8fd25c44c34358c9006aff8ff321350c25a2950.png",
+      "sha256": "b833e252f35dcc47460eb5a9f8fd25c44c34358c9006aff8ff321350c25a2950",
+      "alt": "Cloud2e graphic: Ask about the handoff—scope, ownership and deliverables."
+    }
+  }
+}
