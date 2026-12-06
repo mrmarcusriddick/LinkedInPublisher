@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-08",
+  "posts": {
+    "personal": "An enclave is not a product you buy. It is a boundary your team can explain.\n\nStart with one CUI workflow and trace it from receipt or creation through use, sharing, storage, backup, and disposal. Then add the systems that protect that workflow: identities, endpoints, network controls, monitoring, administrative tools, and other security-protection assets. The boundary should follow the data and the protection functions—not an org chart or a preferred license list.\n\nAt Cloud2e, CMMC preparation includes mapping where CUI lives, defining scope, documenting the environment, and planning remediation around the actual boundary. The intended benefit is clarity: teams can see which assets need attention, which responsibilities belong to the customer or provider, and which changes may affect scope.\n\nIf your enclave can only be described as “the secure side,” it probably needs a better map.\n\nhttps://www.cloud2e.com/insights/cmmc-enclave/\n\n#CMMC #CUI",
+    "company": "Good enclave scoping begins with a data-flow question: where can CUI go?\n\nFor CMMC Level 2, the assessment scope includes assets that process, store, or transmit CUI and security-protection assets that provide security functions to the scope. That makes identity platforms, monitoring, management tooling, backup services, or provider systems relevant when they perform those functions. A network diagram without those dependencies can create a false sense of separation.\n\nCloud2e's CMMC preparation services help contractors map CUI flows, categorize assets, document the boundary in the SSP and network diagrams, and connect scoping decisions to remediation work. An enclave can be useful when it reflects actual operations, but it is not automatically the right answer for every organization.\n\nThe practical test: choose a CUI workflow and ask whether every system, identity, connection, and security dependency around it is visible on the map.\n\nhttps://www.cloud2e.com/insights/cmmc-enclave/\n\n#CMMC #DefenseIndustrialBase"
+  },
+  "sources": [
+    "https://www.cloud2e.com/insights/cmmc-enclave/",
+    "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170"
+  ]
+}
