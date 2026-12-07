@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-09",
+  "images": {
+    "personal": {
+      "path": "assets/556e63bb770556a2bbb8e3d6125e40fba7827f3e07fa93d447daf4988183e187.png",
+      "sha256": "556e63bb770556a2bbb8e3d6125e40fba7827f3e07fa93d447daf4988183e187",
+      "alt": "Cloud2e graphic: Name the owner—purpose, access, and lifecycle for service accounts."
+    },
+    "company": {
+      "path": "assets/556e63bb770556a2bbb8e3d6125e40fba7827f3e07fa93d447daf4988183e187.png",
+      "sha256": "556e63bb770556a2bbb8e3d6125e40fba7827f3e07fa93d447daf4988183e187",
+      "alt": "Cloud2e graphic: Name the owner—purpose, access, and lifecycle for service accounts."
+    }
+  }
+}
