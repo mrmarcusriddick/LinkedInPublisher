@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-10",
+  "images": {
+    "personal": {
+      "path": "assets/f8ab06447c3cac7798800660df2cea53e47c10f55f5cacd885caa3f6437ac431.png",
+      "sha256": "f8ab06447c3cac7798800660df2cea53e47c10f55f5cacd885caa3f6437ac431",
+      "alt": "Cloud2e graphic: Policy to Proof, showing rule, procedure, and record connected in sequence."
+    },
+    "company": {
+      "path": "assets/f8ab06447c3cac7798800660df2cea53e47c10f55f5cacd885caa3f6437ac431.png",
+      "sha256": "f8ab06447c3cac7798800660df2cea53e47c10f55f5cacd885caa3f6437ac431",
+      "alt": "Cloud2e graphic: Policy to Proof, showing rule, procedure, and record connected in sequence."
+    }
+  }
+}
