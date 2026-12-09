@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "images": {
+    "personal": {
+      "path": "assets/c93208f0ed986cd498f9e9cee20e548903bb0782266cc56f3e83fc095884a5ce.png",
+      "sha256": "c93208f0ed986cd498f9e9cee20e548903bb0782266cc56f3e83fc095884a5ce",
+      "alt": "Cloud2e graphic: Remote Access, Owned, connecting user, device, and network path."
+    },
+    "company": {
+      "path": "assets/c93208f0ed986cd498f9e9cee20e548903bb0782266cc56f3e83fc095884a5ce.png",
+      "sha256": "c93208f0ed986cd498f9e9cee20e548903bb0782266cc56f3e83fc095884a5ce",
+      "alt": "Cloud2e graphic: Remote Access, Owned, connecting user, device, and network path."
+    }
+  }
+}
