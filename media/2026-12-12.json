@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12",
+  "images": {
+    "personal": {
+      "path": "assets/e8fb0ddd9e33ebaf164bbc5adb2529fe48c865280a74b271b431aef583209dcf.png",
+      "sha256": "e8fb0ddd9e33ebaf164bbc5adb2529fe48c865280a74b271b431aef583209dcf",
+      "alt": "Cloud landing zone with five connected operational layers and the headline Design the Landing Zone First."
+    },
+    "company": {
+      "path": "assets/e8fb0ddd9e33ebaf164bbc5adb2529fe48c865280a74b271b431aef583209dcf.png",
+      "sha256": "e8fb0ddd9e33ebaf164bbc5adb2529fe48c865280a74b271b431aef583209dcf",
+      "alt": "Cloud landing zone with five connected operational layers and the headline Design the Landing Zone First."
+    }
+  }
+}
