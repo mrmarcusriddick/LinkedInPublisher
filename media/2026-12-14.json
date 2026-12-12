@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-14",
+  "images": {
+    "personal": {
+      "path": "assets/fa34a45a3578e692dd3fc7a6981b36393a9f971aaebc618571ed7b7b19efca7e.png",
+      "sha256": "fa34a45a3578e692dd3fc7a6981b36393a9f971aaebc618571ed7b7b19efca7e",
+      "alt": "Laptop, maintenance checklist, and restart symbol beneath the headline Patch Status Needs Context."
+    },
+    "company": {
+      "path": "assets/fa34a45a3578e692dd3fc7a6981b36393a9f971aaebc618571ed7b7b19efca7e.png",
+      "sha256": "fa34a45a3578e692dd3fc7a6981b36393a9f971aaebc618571ed7b7b19efca7e",
+      "alt": "Laptop, maintenance checklist, and restart symbol beneath the headline Patch Status Needs Context."
+    }
+  }
+}
