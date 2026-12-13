@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-15",
+  "images": {
+    "personal": {
+      "path": "assets/7393da5848edd829b2e34bb5d19f43d256f71286cb58c3984603ccc3f513638b.png",
+      "sha256": "7393da5848edd829b2e34bb5d19f43d256f71286cb58c3984603ccc3f513638b",
+      "alt": "Three illustrated colleagues use a laptop beneath the headline Test the Work, Not Just the Login."
+    },
+    "company": {
+      "path": "assets/7393da5848edd829b2e34bb5d19f43d256f71286cb58c3984603ccc3f513638b.png",
+      "sha256": "7393da5848edd829b2e34bb5d19f43d256f71286cb58c3984603ccc3f513638b",
+      "alt": "Three illustrated colleagues use a laptop beneath the headline Test the Work, Not Just the Login."
+    }
+  }
+}
