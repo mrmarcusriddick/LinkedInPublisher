@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-16",
+  "images": {
+    "personal": {
+      "path": "assets/fd4f717ffed121633064b1aefa8cfa89dbb5dd7cd1d8e26af572828bf1560253.png",
+      "sha256": "fd4f717ffed121633064b1aefa8cfa89dbb5dd7cd1d8e26af572828bf1560253",
+      "alt": "Protected document, envelope, and laptop linked by a blue path beneath Make the Safe Path Clear."
+    },
+    "company": {
+      "path": "assets/fd4f717ffed121633064b1aefa8cfa89dbb5dd7cd1d8e26af572828bf1560253.png",
+      "sha256": "fd4f717ffed121633064b1aefa8cfa89dbb5dd7cd1d8e26af572828bf1560253",
+      "alt": "Protected document, envelope, and laptop linked by a blue path beneath Make the Safe Path Clear."
+    }
+  }
+}
