@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-17",
+  "images": {
+    "personal": {
+      "path": "assets/f990e560dbda24d379ccc27ab880943455e7f19d3d75d9f21edc1140251aafd0.png",
+      "sha256": "f990e560dbda24d379ccc27ab880943455e7f19d3d75d9f21edc1140251aafd0",
+      "alt": "Storage, recovery arrow, laptop and magnifying glass beneath Restored Is Not Yet Verified."
+    },
+    "company": {
+      "path": "assets/f990e560dbda24d379ccc27ab880943455e7f19d3d75d9f21edc1140251aafd0.png",
+      "sha256": "f990e560dbda24d379ccc27ab880943455e7f19d3d75d9f21edc1140251aafd0",
+      "alt": "Storage, recovery arrow, laptop and magnifying glass beneath Restored Is Not Yet Verified."
+    }
+  }
+}
