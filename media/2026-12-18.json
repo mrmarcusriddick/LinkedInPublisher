@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "images": {
+    "personal": {
+      "path": "assets/806108d0b0b14cc2f58c2e2fa9c34f5f832f206f0b52e589962256655ace4439.png",
+      "sha256": "806108d0b0b14cc2f58c2e2fa9c34f5f832f206f0b52e589962256655ace4439",
+      "alt": "Cloud, compute blocks, magnifying glass and capacity sliders beneath Measure Before You Resize."
+    },
+    "company": {
+      "path": "assets/806108d0b0b14cc2f58c2e2fa9c34f5f832f206f0b52e589962256655ace4439.png",
+      "sha256": "806108d0b0b14cc2f58c2e2fa9c34f5f832f206f0b52e589962256655ace4439",
+      "alt": "Cloud, compute blocks, magnifying glass and capacity sliders beneath Measure Before You Resize."
+    }
+  }
+}
