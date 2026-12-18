@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-20",
+  "images": {
+    "personal": {
+      "path": "assets/2e6ba27e0736183c018903e00cc7c9658d2d2c4ec8b6d9eac262ce5c0d779d39.png",
+      "sha256": "2e6ba27e0736183c018903e00cc7c9658d2d2c4ec8b6d9eac262ce5c0d779d39",
+      "alt": "Planning notebook and toolkit under “Plan the work. Then the tools.” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/2e6ba27e0736183c018903e00cc7c9658d2d2c4ec8b6d9eac262ce5c0d779d39.png",
+      "sha256": "2e6ba27e0736183c018903e00cc7c9658d2d2c4ec8b6d9eac262ce5c0d779d39",
+      "alt": "Planning notebook and toolkit under “Plan the work. Then the tools.” with the official Cloud2e logo."
+    }
+  }
+}
