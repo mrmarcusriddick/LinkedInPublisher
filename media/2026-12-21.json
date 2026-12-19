@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-21",
+  "images": {
+    "personal": {
+      "path": "assets/43bca533a60677f4b41b2e79be54eb19f0796ce525760dd7f9b73af5c83f87f1.png",
+      "sha256": "43bca533a60677f4b41b2e79be54eb19f0796ce525760dd7f9b73af5c83f87f1",
+      "alt": "Two workstations and a checked task card beneath “Handoff sent. Ownership accepted?” with the Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/43bca533a60677f4b41b2e79be54eb19f0796ce525760dd7f9b73af5c83f87f1.png",
+      "sha256": "43bca533a60677f4b41b2e79be54eb19f0796ce525760dd7f9b73af5c83f87f1",
+      "alt": "Two workstations and a checked task card beneath “Handoff sent. Ownership accepted?” with the Cloud2e logo."
+    }
+  }
+}
