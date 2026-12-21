@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "images": {
+    "personal": {
+      "path": "assets/d25b17fd851bfed01192c7a6c66ef93ad9bfa947b2429b5a38e8c152e2d574e7.png",
+      "sha256": "d25b17fd851bfed01192c7a6c66ef93ad9bfa947b2429b5a38e8c152e2d574e7",
+      "alt": "Folders and allowed/denied identity cards under “Check access. Not just files.” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/d25b17fd851bfed01192c7a6c66ef93ad9bfa947b2429b5a38e8c152e2d574e7.png",
+      "sha256": "d25b17fd851bfed01192c7a6c66ef93ad9bfa947b2429b5a38e8c152e2d574e7",
+      "alt": "Folders and allowed/denied identity cards under “Check access. Not just files.” with the official Cloud2e logo."
+    }
+  }
+}
