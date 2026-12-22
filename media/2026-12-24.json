@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-24",
+  "images": {
+    "personal": {
+      "path": "assets/5f453a4b7f770ff08b558f5a87b0a803cffa021907da8e27c6a2123a558fbc7e.png",
+      "sha256": "5f453a4b7f770ff08b558f5a87b0a803cffa021907da8e27c6a2123a558fbc7e",
+      "alt": "Backup appliance, alert bell and action checklist beneath “Backup alert. What next?” with the Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/5f453a4b7f770ff08b558f5a87b0a803cffa021907da8e27c6a2123a558fbc7e.png",
+      "sha256": "5f453a4b7f770ff08b558f5a87b0a803cffa021907da8e27c6a2123a558fbc7e",
+      "alt": "Backup appliance, alert bell and action checklist beneath “Backup alert. What next?” with the Cloud2e logo."
+    }
+  }
+}
