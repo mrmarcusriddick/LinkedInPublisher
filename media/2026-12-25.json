@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-25",
+  "images": {
+    "personal": {
+      "path": "assets/b671b348f75384cf312b729719bc07dcf65cee9a9ce0295b92e26f42a932ade4.png",
+      "sha256": "b671b348f75384cf312b729719bc07dcf65cee9a9ce0295b92e26f42a932ade4",
+      "alt": "Cloud, code document and adjustment dial beneath “Keep code and cloud aligned.” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/b671b348f75384cf312b729719bc07dcf65cee9a9ce0295b92e26f42a932ade4.png",
+      "sha256": "b671b348f75384cf312b729719bc07dcf65cee9a9ce0295b92e26f42a932ade4",
+      "alt": "Cloud, code document and adjustment dial beneath “Keep code and cloud aligned.” with the official Cloud2e logo."
+    }
+  }
+}
