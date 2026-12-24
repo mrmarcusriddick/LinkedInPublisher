@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-26",
+  "images": {
+    "personal": {
+      "path": "assets/7c7dfa8e0a0743edfe5e95a011f1b846b7a69681567381a8ab9bd5372b9d88ca.png",
+      "sha256": "7c7dfa8e0a0743edfe5e95a011f1b846b7a69681567381a8ab9bd5372b9d88ca",
+      "alt": "Calendar, license cards and magnifying glass beneath “Review before renewal.” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/7c7dfa8e0a0743edfe5e95a011f1b846b7a69681567381a8ab9bd5372b9d88ca.png",
+      "sha256": "7c7dfa8e0a0743edfe5e95a011f1b846b7a69681567381a8ab9bd5372b9d88ca",
+      "alt": "Calendar, license cards and magnifying glass beneath “Review before renewal.” with the official Cloud2e logo."
+    }
+  }
+}
