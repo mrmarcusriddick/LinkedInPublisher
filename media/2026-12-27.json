@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-27",
+  "images": {
+    "personal": {
+      "path": "assets/f458e40ea3c3dd97c983d27c2bb34edebae1edb0e1892c64ad74e39a63f76220.png",
+      "sha256": "f458e40ea3c3dd97c983d27c2bb34edebae1edb0e1892c64ad74e39a63f76220",
+      "alt": "Server and documents with review arrows beneath “System changed? Review the docs.” and the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/f458e40ea3c3dd97c983d27c2bb34edebae1edb0e1892c64ad74e39a63f76220.png",
+      "sha256": "f458e40ea3c3dd97c983d27c2bb34edebae1edb0e1892c64ad74e39a63f76220",
+      "alt": "Server and documents with review arrows beneath “System changed? Review the docs.” and the official Cloud2e logo."
+    }
+  }
+}
