@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-28",
+  "images": {
+    "personal": {
+      "path": "assets/9ef5fcbf70208f670521c58abe23e914b2f3d9a6f6551130f7ad5f72b5d6b5ac.png",
+      "sha256": "9ef5fcbf70208f670521c58abe23e914b2f3d9a6f6551130f7ad5f72b5d6b5ac",
+      "alt": "Exercise table linked to an action checklist beneath “Turn lessons into action.” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/9ef5fcbf70208f670521c58abe23e914b2f3d9a6f6551130f7ad5f72b5d6b5ac.png",
+      "sha256": "9ef5fcbf70208f670521c58abe23e914b2f3d9a6f6551130f7ad5f72b5d6b5ac",
+      "alt": "Exercise table linked to an action checklist beneath “Turn lessons into action.” with the official Cloud2e logo."
+    }
+  }
+}
