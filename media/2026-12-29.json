@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-29",
+  "images": {
+    "personal": {
+      "path": "assets/e4cf0e96cb6c823aba7125ebfe361c3c66b06dde596da6fe2f1fa6bc9d9ebfd0.png",
+      "sha256": "e4cf0e96cb6c823aba7125ebfe361c3c66b06dde596da6fe2f1fa6bc9d9ebfd0",
+      "alt": "Repeated support tickets, magnifying glass and headset under “Same issue. New ticket?” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/e4cf0e96cb6c823aba7125ebfe361c3c66b06dde596da6fe2f1fa6bc9d9ebfd0.png",
+      "sha256": "e4cf0e96cb6c823aba7125ebfe361c3c66b06dde596da6fe2f1fa6bc9d9ebfd0",
+      "alt": "Repeated support tickets, magnifying glass and headset under “Same issue. New ticket?” with the official Cloud2e logo."
+    }
+  }
+}
