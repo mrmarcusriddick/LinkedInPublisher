@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-30",
+  "images": {
+    "personal": {
+      "path": "assets/7f8d9438c27102c0ca7cd706566c25146068149a6eb98f6d02610b6aea4a2316.png",
+      "sha256": "7f8d9438c27102c0ca7cd706566c25146068149a6eb98f6d02610b6aea4a2316",
+      "alt": "Move the workflow, not just the mailbox: connected email, application and scanner icons above the Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/7f8d9438c27102c0ca7cd706566c25146068149a6eb98f6d02610b6aea4a2316.png",
+      "sha256": "7f8d9438c27102c0ca7cd706566c25146068149a6eb98f6d02610b6aea4a2316",
+      "alt": "Move the workflow, not just the mailbox: connected email, application and scanner icons above the Cloud2e logo."
+    }
+  }
+}
