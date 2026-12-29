@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "images": {
+    "personal": {
+      "path": "assets/b9196b7618338b1655a29eb2aad84e70a53cb70c18b05b5414809a5a99a09759.png",
+      "sha256": "b9196b7618338b1655a29eb2aad84e70a53cb70c18b05b5414809a5a99a09759",
+      "alt": "Keep the team connected: phone and chat icons illustrate alternate incident contact paths above the Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/b9196b7618338b1655a29eb2aad84e70a53cb70c18b05b5414809a5a99a09759.png",
+      "sha256": "b9196b7618338b1655a29eb2aad84e70a53cb70c18b05b5414809a5a99a09759",
+      "alt": "Keep the team connected: phone and chat icons illustrate alternate incident contact paths above the Cloud2e logo."
+    }
+  }
+}
