@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-01",
+  "images": {
+    "personal": {
+      "path": "assets/5cf2f830e46ba620e566e7cfc3aae38a96cbd616b21876a47c5fa91fab6b3fe6.png",
+      "sha256": "5cf2f830e46ba620e566e7cfc3aae38a96cbd616b21876a47c5fa91fab6b3fe6",
+      "alt": "Automate with a failure plan: cloud, clock, alert and checklist artwork above the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/5cf2f830e46ba620e566e7cfc3aae38a96cbd616b21876a47c5fa91fab6b3fe6.png",
+      "sha256": "5cf2f830e46ba620e566e7cfc3aae38a96cbd616b21876a47c5fa91fab6b3fe6",
+      "alt": "Automate with a failure plan: cloud, clock, alert and checklist artwork above the official Cloud2e logo."
+    }
+  }
+}
