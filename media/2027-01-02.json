@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-02",
+  "images": {
+    "personal": {
+      "path": "assets/acadb8740685fed25fea58d66b548b118e185ec1a5dac2eca48eb4ba7955469e.png",
+      "sha256": "acadb8740685fed25fea58d66b548b118e185ec1a5dac2eca48eb4ba7955469e",
+      "alt": "Keep spare laptops ready: laptop and maintenance checklist with Provision, Patch, Verify text and Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/acadb8740685fed25fea58d66b548b118e185ec1a5dac2eca48eb4ba7955469e.png",
+      "sha256": "acadb8740685fed25fea58d66b548b118e185ec1a5dac2eca48eb4ba7955469e",
+      "alt": "Keep spare laptops ready: laptop and maintenance checklist with Provision, Patch, Verify text and Cloud2e logo."
+    }
+  }
+}
