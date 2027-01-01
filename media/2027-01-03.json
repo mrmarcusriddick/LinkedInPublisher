@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-03",
+  "images": {
+    "personal": {
+      "path": "assets/b2a056c4351b876807f440a408ee8336b1e3fc5ed4e99f045f87a4c416394ae7.png",
+      "sha256": "b2a056c4351b876807f440a408ee8336b1e3fc5ed4e99f045f87a4c416394ae7",
+      "alt": "Requirements and verification: reference book and magnifying glass over an operational record, with the Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/b2a056c4351b876807f440a408ee8336b1e3fc5ed4e99f045f87a4c416394ae7.png",
+      "sha256": "b2a056c4351b876807f440a408ee8336b1e3fc5ed4e99f045f87a4c416394ae7",
+      "alt": "Requirements and verification: reference book and magnifying glass over an operational record, with the Cloud2e logo."
+    }
+  }
+}
