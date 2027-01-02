@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-04",
+  "images": {
+    "personal": {
+      "path": "assets/b19d4ede5e6c94da7ed194443befaae169ce7fade44b44e01dcb8007b96841be.png",
+      "sha256": "b19d4ede5e6c94da7ed194443befaae169ce7fade44b44e01dcb8007b96841be",
+      "alt": "Blue CUI folders and a purple backup vault under “MAP EVERY CUI COPY,” with the official Cloud2e logo."
+    },
+    "company": {
+      "path": "assets/b19d4ede5e6c94da7ed194443befaae169ce7fade44b44e01dcb8007b96841be.png",
+      "sha256": "b19d4ede5e6c94da7ed194443befaae169ce7fade44b44e01dcb8007b96841be",
+      "alt": "Blue CUI folders and a purple backup vault under “MAP EVERY CUI COPY,” with the official Cloud2e logo."
+    }
+  }
+}
